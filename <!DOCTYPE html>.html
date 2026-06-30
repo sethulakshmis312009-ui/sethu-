@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RuralHealth Connect | Bridging the Care Gap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h2>RuralHealth <span>Connect</span></h2>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#about">Our Mission</a></li>
+                    <li><a href="#services">Solutions</a></li>
+                    <li><a href="#book">Get Care</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Healthcare Shouldn't Depend on Your Zip Code</h1>
+            <p>Bringing reliable, virtual, and mobile healthcare directly to rural and underserved communities.</p>
+            <a href="#book" class="btn">Find Nearest Care</a>
+        </div>
+    </section>
+
+    <!-- Mission / About Section -->
+    <section id="about" class="about container">
+        <h2>The Rural Healthcare Challenge</h2>
+        <p>Millions of people living in rural areas face significant barriers to accessing quality healthcare, including long travel times, shortage of local specialists, and limited broadband. <strong>RuralHealth Connect</strong> deploys a three-pronged approach to solve this crisis.</p>
+    </section>
+
+    <!-- Solutions / Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Solutions</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>1. Telehealth Booths</h3>
+                    <p>Local high-speed internet hubs equipped with medical devices, allowing patients to consult with urban specialists virtually without needing to travel hours.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Mobile Clinics</h3>
+                    <p>Traveling medical vans staffed with nurse practitioners and basic diagnostic tools visiting remote villages on a regular weekly schedule.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Health Workers</h3>
+                    <p>Training trusted local community members in basic triaging, preventative care management, and remote monitoring assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Care Booking Section -->
+    <section id="book" class="booking container">
+        <h2>Request a Care Visit or Consultation</h2>
+        <p>Fill out the form below, and a community care coordinator will reach out to schedule a mobile clinic visit or set up a virtual kiosk appointment.</p>
+        
+        <form class="booking-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required placeholder="John Doe">
+            </div>
+            <div class="form-group">
+                <label for="community">Community / Rural Area Name</label>
+                <input type="text" id="community" required placeholder="e.g., Pine Ridge Community">
+            </div>
+            <div class="form-group">
+                <label for="service-type">Required Service</label>
+                <select id="service-type">
+                    <option value="telehealth">Virtual Doctor Consultation (Telehealth Kiosk)</option>
+                    <option value="mobile">Mobile Clinic Routine Checkup</option>
+                    <option value="worker">Home Visit by Health Worker</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 RuralHealth Connect. Dedicated to equitable healthcare access for all.</p>
+    </footer>
+
+</body>
+</html>
+2. CSS (style.css)
+CSS
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #007791; /* Medical Teal */
+    --secondary-color: #2a9d8f;
+    --dark-color: #2b2d42;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+}
+
+body {
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* --- Header & Nav --- */
+header {
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h2 {
+    color: var(--dark-color);
+}
+
+.logo span {
+    color: var(--primary-color);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(0, 119, 145, 0.7), rgba(43, 45, 66, 0.8)), 
+                url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=2070') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--secondary-color);
+    color: var(--white);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: var(--primary-color);
+}
+
+/* --- About Section --- */
+.about {
+    text-align: center;
+    max-width: 800px;
+}
+
+.about h2 {
+    font-size: 2.2rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+/* --- Solutions Grid --- */
+.services {
+    background-color: var(--light-bg);
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--primary-color);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: var(--dark-color);
+}
+
+/* --- Form / Booking Section --- */
+.booking h2 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.booking p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--light-bg);
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.btn-submit {
+    width: 100%;
+}
+
+/* --- Footer --- */
+footer {
+    background: var(--dark-color);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* --- Responsive Adjustments --- */
+@media(max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+}
